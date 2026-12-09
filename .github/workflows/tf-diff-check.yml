@@ -17,7 +17,7 @@ jobs:
     if: github.actor != 'dependabot[bot]' && github.event.pull_request.head.repo.fork == false
     uses: clouddrove/github-shared-workflows/.github/workflows/tf-diff-checks.yml@v2
     with:
-      terraform_directory: './examples/alb-asg/'
+      terraform_directory: './example/alb-asg/'
       provider: 'aws'
       target_branch: 'master'
       aws_region: 'ca-central-1'
@@ -26,7 +26,7 @@ jobs:
     if: github.actor != 'dependabot[bot]' && github.event.pull_request.head.repo.fork == false
     uses: clouddrove/github-shared-workflows/.github/workflows/tf-diff-checks.yml@v2
     with:
-      terraform_directory: './examples/alb-ec2/'
+      terraform_directory: './example/alb-ec2/'
       provider: 'aws'
       target_branch: 'master'
       aws_region: 'ca-central-1'
@@ -35,7 +35,7 @@ jobs:
     if: github.actor != 'dependabot[bot]' && github.event.pull_request.head.repo.fork == false
     uses: clouddrove/github-shared-workflows/.github/workflows/tf-diff-checks.yml@v2
     with:
-      terraform_directory: './examples/alb/'
+      terraform_directory: './example/alb/'
       provider: 'aws'
       target_branch: 'master'
       aws_region: 'ca-central-1'
@@ -44,7 +44,7 @@ jobs:
     if: github.actor != 'dependabot[bot]' && github.event.pull_request.head.repo.fork == false
     uses: clouddrove/github-shared-workflows/.github/workflows/tf-diff-checks.yml@v2
     with:
-      terraform_directory: './examples/clb/'
+      terraform_directory: './example/clb/'
       provider: 'aws'
       target_branch: 'master'
       aws_region: 'ca-central-1'
@@ -53,7 +53,7 @@ jobs:
     if: github.actor != 'dependabot[bot]' && github.event.pull_request.head.repo.fork == false
     uses: clouddrove/github-shared-workflows/.github/workflows/tf-diff-checks.yml@v2
     with:
-      terraform_directory: './examples/nlb/'
+      terraform_directory: './example/nlb/'
       provider: 'aws'
       target_branch: 'master'
       aws_region: 'ca-central-1'
